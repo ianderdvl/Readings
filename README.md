@@ -4,6 +4,257 @@ A public reading hub for my Georgetown Security Studies Program coursework.
 
 The purpose of this repository is to keep publicly accessible course readings in one place so they can be opened from any browser without needing to sign into ChatGPT, Google Drive, or another personal account.
 
+# SEST 5001 Final Exam — Operation Iraqi Freedom
+
+## Project purpose
+
+Help Isaac Andersen develop three analytical essays for Georgetown University’s SEST 5001 final exam, taught by Professor Susan Bryant.
+
+The chosen case is the U.S. invasion of Iraq in 2003, Operation Iraqi Freedom.
+
+We have completed an initial historical briefing and selected Question 1 in all three sections. We are currently developing our understanding, arguments, and evidence. No essay drafts have been completed, and the working theses below remain provisional.
+
+The next assistant should use this file as a handoff and continue working collaboratively with Isaac.
+
+## Assignment requirements
+
+- Write three essays, one for each section.
+- Each essay is assigned 1,000 words.
+- Use outside research and cite relevant course readings.
+- Each essay needs a clear thesis supported by evidence and examples.
+- Submit all three essays in one `.doc` or `.docx` file.
+- Use the provided exam cover sheet as the first page.
+- Filename must be Isaac’s student ID, beginning with `G0`.
+- Do not use his name as the filename.
+- Double-space the essay text.
+- Add no extra space between paragraphs.
+- Use a 12-point font.
+- Use one-inch margins.
+- Put page numbers at the bottom, centered or right-aligned.
+- Use full Chicago Manual of Style footnotes at the bottom of each page.
+- Footnotes must be single-spaced and use a 10-point font.
+- Footnotes do not count toward the word count.
+- Submit through Canvas by Tuesday, December 15, 2026, at 9:00 p.m. Eastern.
+- Canvas stops accepting submissions at 9:00 p.m.
+- The stated late penalty is two-thirds of a letter grade for each day or fraction of a day late.
+
+Cover sheet:
+https://georgetown.instructure.com/courses/240575/files/19011421/download?download_frd=1
+
+The cover sheet has not been downloaded or inspected. Isaac’s student ID has not been provided.
+
+## Selected prompts
+
+### Section I — Question 1
+
+“Was the chosen strategy successful, and did it meet its desired objectives? Why or why not? Evaluate the strategy’s effectiveness using the ends/ways/means construct. Be sure to also address risk and assumptions in your response.”
+
+### Section II — Question 1
+
+“Use the Clausewitizian trinity to assess the chosen strategy and how the war unfolded. Provide examples throughout.”
+
+### Section III — Question 1
+
+“How did the character of civil-military relations impact the strategic choices made?”
+
+Each response is a separate 1,000-word essay.
+
+## Working approach
+
+Isaac initially knew relatively little about this war and requested a substantive briefing before developing essay themes. Continue explaining unfamiliar events and actors as needed.
+
+He values clear causal reasoning, precise arguments, and insightful application of course concepts. He prefers direct, substantive discussion with minimal filler.
+
+The essays should develop distinct explanations while remaining compatible with one another.
+
+- Essay I evaluates effectiveness through ends, ways, means, risk, and assumptions.
+- Essay II explains the interaction of passion, chance, and political purpose as the war evolved.
+- Essay III explains how civil-military relationships and decision processes shaped strategic choices.
+
+The assistant previously suggested Section I Question 2 on coherence. Isaac explicitly chose Question 1 in all three sections. Follow the selected prompts above.
+
+## Historical foundation already discussed
+
+### Origins and objectives
+
+The 1991 Gulf War expelled Iraqi forces from Kuwait but left Saddam Hussein in power. The following decade involved sanctions, weapons inspections, containment, and periodic military action.
+
+After September 11, the Bush administration became less willing to tolerate uncertainty about hostile regimes and weapons of mass destruction. Its case for invasion linked Iraq’s alleged weapons capabilities, possible future cooperation with terrorists, and the danger of waiting.
+
+Public objectives included disarming Iraq, removing Saddam, protecting American security, and helping establish a united, stable, free Iraq.
+
+Postwar investigations did not substantiate the active WMD stockpiles alleged before the invasion. The 9/11 Commission found no evidence of a collaborative operational relationship between Saddam’s regime and al-Qaeda.
+
+When evaluating the decision, distinguish information available before the invasion from subsequent findings.
+
+### Invasion and occupation
+
+The invasion began March 19, 2003, in Washington time, March 20 in Iraq. Baghdad fell on April 9.
+
+Coalition forces rapidly defeated Saddam’s conventional military and dismantled his regime. The collapse of government authority created immediate requirements for public security and administration.
+
+In May 2003, the Coalition Provisional Authority under L. Paul Bremer issued orders for de-Baʿathification and the dissolution of the armed forces and other regime institutions.
+
+These policies pursued a break with dictatorship while also reducing institutional capacity and excluding many people from the emerging order. Much of the army had already dispersed. Analysis must address the choice about recall, vetting, and reconstruction.
+
+Saddam’s capture in December 2003 did not end the insurgency.
+
+### Political transition and widening war
+
+In 2004, coalition forces faced Sunni resistance in Fallujah and Shiʿa armed opposition associated with Muqtada al-Sadr. Abu Ghraib damaged American legitimacy.
+
+Formal sovereignty transferred to an Iraqi interim government in June 2004. Elections and constitutional development followed in 2005.
+
+Grand Ayatollah Ali al-Sistani successfully pressed for direct elections, demonstrating the influence of religious authority over the transition.
+
+The February 2006 bombing of the al-Askari shrine in Samarra accelerated sectarian violence. Nouri al-Maliki became prime minister in May 2006.
+
+### Adaptation and aftermath
+
+The Sunni Awakening began before the January 2007 announcement of the U.S. troop surge. Sunni leaders increasingly opposed al-Qaeda in Iraq and cooperated with American forces.
+
+The surge, changes in military practice, local political realignment, and other developments contributed to declining violence. The relative contribution of each remains debated.
+
+Improved security did not resolve all disputes about power, inclusion, and control of state institutions.
+
+U.S. forces withdrew in December 2011 under a timetable negotiated in 2008. ISIS’s seizure of Mosul in 2014 provides evidence of later fragility, but explanations must also account for intervening Iraqi decisions and the Syrian war.
+
+## Essay I — Provisional argument
+
+The strategy achieved regime change and helped establish representative institutions, but its overall results fell short of its security objectives. The coalition possessed the military means to overthrow Saddam. Its approach to establishing a stable successor depended on unreliable assumptions about institutional continuity, Iraqi cooperation, and political reconciliation.
+
+A particularly promising insight is that regime change served two roles.
+
+- It was an immediate end achieved by the invasion.
+- It was also a way intended to achieve larger security and political ends.
+
+Evaluate whether removing Saddam actually produced those larger benefits.
+
+Possible analytical structure:
+
+1. Define the principal objectives and the period being assessed.
+2. Explain how regime change was expected to produce security and political transformation.
+3. Assess the military and civilian resources available.
+4. Test assumptions about Iraqi institutions, public acceptance, and political cooperation.
+5. Compare the risks of continued containment with the risks accepted through invasion.
+6. Deliver a qualified judgment that acknowledges both achievements and costs.
+
+Potential counterargument: Saddam’s removal and representative institutions were substantial achievements, and postwar difficulties do not erase them.
+
+Avoid implying that additional troops alone would have guaranteed a satisfactory political outcome.
+
+## Essay II — Provisional argument
+
+Changing Iraqi fears, loyalties, and political purposes altered what American military power could accomplish. The occupation encountered growing resistance when communities feared exclusion and gained opportunities when Sunni leaders judged cooperation with coalition forces useful for their own security.
+
+Use Clausewitz’s trinity accurately:
+
+- Primordial violence, hatred, and enmity.
+- Chance and probability, including the scope for military creativity.
+- Subordination to political purpose.
+
+Clausewitz associates these tendencies principally with the people, the commander and army, and government. Analyze their interaction rather than treating them as three isolated institutional categories.
+
+Promising episodes:
+
+- Post-9/11 American fear and changing willingness to accept preventive war.
+- The Samarra bombing and escalation of sectarian insecurity.
+- The Awakening and surge as an interaction between local purposes and military adaptation.
+
+The Awakening offers a strong example of actors changing alignments while continuing to pursue local security and political influence.
+
+Verify the formulation against the assigned Clausewitz edition and cite it directly.
+
+## Essay III — Provisional argument
+
+Civilian and military leaders gave sustained attention to defeating Saddam while leaving critical questions about occupation requirements unresolved. Civilian preferences shaped this imbalance, and senior military commanders also contributed through their judgments about the campaign and its aftermath.
+
+Central comparison:
+
+- Gen. Eric Shinseki, Army chief of staff, warned that postwar control could require several hundred thousand troops.
+- Deputy Defense Secretary Paul Wolfowitz publicly rejected that estimate.
+- Gen. Tommy Franks, CENTCOM commander, held responsibility for the campaign plan.
+
+Explain the different offices, responsibilities, access, and influence of these actors. Military leaders did not hold one uniform position.
+
+Questions to investigate:
+
+- Who defined the mission and its success criteria?
+- Whose advice influenced decisions?
+- How were assumptions challenged or accepted?
+- Who owned responsibility for postwar security?
+- How did civilian preferences and military professional judgments interact?
+
+Potential counterargument: civilian control legitimately permits leaders to reject military advice, and larger force levels alone could not settle Iraqi political disputes.
+
+The essay must explain how the relationship and decision process affected strategic choices.
+
+## Research starting points
+
+These sources informed the initial briefing. Retrieve and inspect the relevant passages before using them in final footnotes. Existing chat citations are not publication-ready Chicago citations.
+
+### Contemporary objectives and inspections
+
+George W. Bush, address on Iraq, March 17, 2003:
+https://www.govinfo.gov/content/pkg/PPP-2003-book1/html/PPP-2003-book1-doc-pg277.htm
+
+Bush, address announcing military operations, March 19, 2003:
+https://2001-2009.state.gov/p/nea/rls/rm/18851.htm
+
+Hans Blix, Security Council statement, March 7, 2003:
+https://www.un.org/Depts/unmovic/SC7asdelivered.htm
+
+### Planning and military history
+
+RAND, After Saddam: Prewar Planning and the Occupation of Iraq, summary:
+https://www.rand.org/content/dam/rand/pubs/monographs/2008/RAND_MG642.sum.pdf
+
+RAND, Operation IRAQI FREEDOM: Decisive War, Elusive Peace, synopsis:
+https://www.rand.org/content/dam/rand/pubs/research_reports/RR1200/RR1214/RAND_RR1214.synopsis.pdf
+
+The U.S. Army in the Iraq War, Volume 1:
+https://media.defense.gov/2023/May/05/2003216672/-1/-1/0/3667.PDF
+
+### Occupation decisions and adaptation
+
+James P. Pfiffner, “US Blunders in Iraq: De-Baathification and Disbanding the Army”:
+https://pfiffner.schar.gmu.edu/files/pdfs/Articles/CPA%20Orders%2C%20Iraq%20PDF.pdf
+
+Stephen Biddle, Jeffrey A. Friedman, and Jacob N. Shapiro, “Testing the Surge: Why Did Violence Decline in Iraq in 2007?”:
+https://www.belfercenter.org/publication/testing-surge-why-did-violence-decline-iraq-2007
+
+### Overview and retrospective assessment
+
+Council on Foreign Relations, Iraq War timeline:
+https://www.cfr.org/articles/iraq-war-2
+
+UK parliamentary briefing on the Chilcot Inquiry:
+https://researchbriefings.files.parliament.uk/documents/CDP-2016-0235/CDP-2016-0235.pdf
+
+Find the original Iraq Survey Group findings and relevant 9/11 Commission passages for any final claims about WMD and terrorism links.
+
+## Course readings and remaining needs
+
+The complete syllabus and assigned readings have not been supplied in this conversation.
+
+Potentially relevant authors discussed include Clausewitz, Meiser, and Freedman. Confirm the assigned works, editions, and passages before attributing specific arguments or preparing citations.
+
+Needed before final submission:
+
+- Confirm essay scope and develop Isaac’s preferred theses.
+- Retrieve relevant course readings.
+- Verify evidence and record exact page numbers.
+- Draft, revise, and check all three word counts.
+- Download and complete the official cover sheet.
+- Obtain Isaac’s student ID.
+- Assemble and inspect the final Word document with correctly formatted footnotes.
+
+## Immediate continuation
+
+Resume with Essay I. Help Isaac clarify the ends, ways, means, risks, and assumptions of the invasion strategy and test the proposed argument against evidence and counterarguments.
+
+The goal is to develop arguments Isaac understands and can defend. Treat the theses in this handoff as starting points for discussion and research.
+
 ---
 
 # SEST 5000 — Theory and Practice of Security
