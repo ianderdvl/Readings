@@ -4,6 +4,228 @@ A public reading hub for my Georgetown Security Studies Program coursework.
 
 The purpose of this repository is to keep publicly accessible course readings in one place so they can be opened from any browser without needing to sign into ChatGPT, Google Drive, or another personal account.
 
+
+# SEST 5000 — Final Exam Preparation
+
+**Course:** Theory and Practice of Security | Fall 2026 | Prof. Cole Livieratos
+
+**Working premise:** Apply first-half theoretical frameworks to second-half cases and circumstances. The prompts below are practice predictions, not confirmed exam questions. This is a working study guide, not a completed source audit.
+
+## 1. Preparation Strategy
+
+Build an analytical toolkit and indexed evidence bank rather than memorizing readings individually. Aim for 20–30 reusable, precisely attributable pieces of evidence.
+
+- Identify the outcome to explain.
+- Select the relevant causal mechanism.
+- Formulate a defensible thesis.
+- Retrieve historical evidence that supports or qualifies it.
+- Test the strongest rival explanation and specify scope conditions.
+
+## 2. First-Half Theoretical Toolkit
+
+| Framework | Causal mechanism | Key authors |
+|---|---|---|
+| Structural realism | Anarchy and vulnerability incentivize self-help and balancing | Waltz |
+| Offensive realism | Uncertainty about intentions incentivizes power maximization | Mearsheimer |
+| Security dilemma | Defensive measures generate reciprocal insecurity | Jervis (1978) |
+| Neoliberal institutionalism | Institutions reduce uncertainty, facilitate monitoring and sustain cooperation | Keohane |
+| Liberal order | Institutional restraint makes dominant power more acceptable | Ikenberry |
+| Liberal preference formation | Societal interests and political representation shape state preferences | Moravcsik |
+| Constructivism | Social interaction transforms identities, interests and expectations | Wendt |
+| Normative constraints | Shared understandings constrain legitimate behavior | Finnemore, Tannenwald |
+| Organizational politics | Routines and institutional interests distort strategic choices | Allison, Snyder |
+| Presidential agency | Leaders retain discretion over choices and institutional priorities | Krasner |
+| Individual agency | Leadership characteristics alter outcomes under similar structural conditions | Byman & Pollack |
+| Misperception | Existing beliefs distort interpretation of new information | Jervis (1968) |
+| Prospect theory | Perceived losses can increase willingness to accept risk | Levy |
+| Leadership experience | Experience shapes delegation and information processing | Saunders |
+
+**Memorize causal arrows, not merely paradigms.**
+
+The three images locate explanations; paradigms specify assumptions and mechanisms. They are not interchangeable.
+
+A useful multilevel heuristic:
+
+International pressure → Domestic filtering → Leader interpretation → Decision → Organizational execution
+
+Each arrow requires evidence.
+
+## 3. Preliminary Evidence Bank
+
+| Mechanism | Historical application | Explanatory significance | Theoretical anchor |
+|---|---|---|---|
+| Security dilemma | WWI arms competition; early Cold War | Measures intended to improve security can reduce another state's perceived security | Jervis |
+| Organizational dysfunction | German and French offensive doctrine before WWI | Institutional incentives can privilege offensive doctrine independently of its strategic merits | Snyder, Allison |
+| Individual agency | Hitler's ideological objectives; Gorbachev's foreign policy changes | Leadership can alter behavior beyond what structural constraints predict | Byman & Pollack |
+| Misperception | European expectations before WWI; Cold War threat assessments | Prior beliefs shape interpretation of ambiguous behavior | Jervis |
+| Institutional cooperation | NATO's survival after the Soviet collapse | Institutions can acquire enduring functions beyond their original purpose | Keohane, Ikenberry |
+| Identity transformation | Franco-German reconciliation; Soviet New Thinking | Changing relationships can transform interests | Wendt |
+| Normative restraint | Nuclear nonuse after 1945 | Perceived legitimacy can affect decisions independently of physical utility | Tannenwald |
+| Credible commitment | Civil war settlement and disarmament | Parties may prefer peace but cannot credibly guarantee future security | Walter, Jervis |
+| Risk acceptance | Japan's decision for war in 1941 | Perceived deterioration of an existing position can encourage risky choices | Levy |
+| Strategic overextension | Post-Cold War American interventionism | Extensive commitments may consume resources and provoke resistance | Mearsheimer & Walt |
+
+These are candidate applications, not proof of the mechanisms. Establish the intervening causal steps and test alternative explanations.
+
+## 4. Likely Essay Prompts and Argument Outlines
+
+### Prompt 1 — Which level of analysis best explains the origins of interstate war?
+
+**Thesis:** Systemic pressures establish incentives for competition, but domestic institutions and individual interpretations determine whether those pressures produce war.
+
+| Evidence | What it demonstrates |
+|---|---|
+| WWI alliance competition | Systemic vulnerability |
+| German and French offensive doctrine | Domestic organizational distortion |
+| Hitler's expansionist objectives | Individual agency and ideology |
+| Cold War nuclear restraint | Competition need not produce direct war |
+
+**Counterargument:** Structural realism explains recurring competition across different political systems and leadership personalities.
+
+**Rebuttal:** Explaining recurring competition is not equivalent to explaining the timing, form, or outbreak of particular wars.
+
+### Prompt 2 — Does realism adequately explain the origins and termination of the Cold War?
+
+**Thesis:** Realism provides a powerful explanation of the emergence of bipolar competition but is insufficient to explain the peaceful transformation of Soviet-American relations and the persistence of Western institutions.
+
+**Evidence pillars:**
+
+- Bipolarity and mutual vulnerability explain competition.
+- Soviet economic difficulties help explain incentives for retrenchment.
+- Gorbachev's New Thinking helps explain the particular form retrenchment took.
+- NATO's persistence demonstrates that institutions can outlive their original structural rationale.
+
+**Counterargument:** Soviet material decline explains the end of competition and the collapse of the Soviet Union.
+
+**Rebuttal:** Material decline created incentives for adjustment but did not uniquely determine the leadership's chosen response.
+
+### Prompt 3 — Under what conditions are deterrence and compellence effective?
+
+**Thesis:** Coercion succeeds when credible capabilities and commitments interact with an accurate understanding of the adversary's preferences, perceptions, and available alternatives.
+
+| Mechanism | Evidence |
+|---|---|
+| Credibility | Cold War nuclear deterrence |
+| Reassurance | Cuban Missile Crisis settlement |
+| Misperception | Divergent interpretations of military signals |
+| Asymmetric stakes | Nuclear powers failing to deter limited challenges |
+| Risk manipulation | Escalation management during the Ukraine war |
+
+**Authors:** Schelling, Jervis, Levy, Art & Greenhill, Avey, Janice Gross Stein.
+
+Possessing overwhelming power does not guarantee the ability to manipulate another actor's decisions.
+
+Distinguish deterrence (preventing action) from compellence (inducing action).
+
+### Prompt 4 — Why are civil wars difficult to resolve, and when can external intervention succeed?
+
+**Thesis:** Civil wars persist not simply because combatants possess incompatible preferences, but because the absence of credible enforcement makes negotiated cooperation dangerously vulnerable to exploitation.
+
+**Empirical anchor:** Barbara Walter (1997), "The Critical Barrier to Civil War Settlement," International Organization 51(3), pp. 335–364.
+
+Her study examines 41 civil wars; she reports that roughly 55% of interstate wars and 20% of civil wars ended through negotiated settlements between 1940 and 1990. Verify exact wording and page before quoting.
+
+**Causal mechanism:**
+
+Disarmament → Vulnerability to exploitation → Inability to credibly commit → Continued fighting
+
+External guarantees can alter incentives by making violations costly.
+
+Connect to Jervis's security dilemma, Keohane's institutional cooperation, and Betts's critique of impartial intervention.
+
+### Prompt 5 — Do norms independently constrain state behavior?
+
+**Thesis:** Norms exercise independent causal influence by shaping perceptions of legitimate action, but their effectiveness varies with perceived existential threats, domestic political incentives, and enforcement mechanisms.
+
+**Evidence pillars:**
+
+- Nuclear nonuse and the nuclear taboo.
+- Development of humanitarian intervention norms.
+- Responsibility to Protect.
+- Inconsistent international responses to humanitarian crises.
+
+**Authors:** Wendt, Finnemore, Tannenwald, Walzer, Power, Evans & Sahnoun, Paris.
+
+**Counterargument:** States observe norms only when compliance coincides with material interests.
+
+**Rebuttal:** Examine whether norms change which options leaders consider acceptable, rather than merely whether compliance occurs.
+
+### Prompt 6 — What grand strategy should the United States pursue?
+
+**Thesis:** The sustainability of American grand strategy depends on balancing the material costs of international commitments against the institutional and relational benefits those commitments generate.
+
+| Author | Role in argument |
+|---|---|
+| Waltz | Structural constraints |
+| Mearsheimer | Power competition and overextension |
+| Keohane | Institutional cooperation |
+| Ikenberry | Institutionalized leadership |
+| Wendt | Relationships and evolving interests |
+| Drezner et al. | Adaptability and domestic feasibility |
+| Wivel | Strategic leverage beyond material power |
+
+Establish conditions under which international commitments become assets rather than liabilities.
+
+Distinguish coherence of purpose from rigidity of method.
+
+## 5. Reusable Essay Construction Template
+
+1. **Thesis:** Answer the question directly, specifying cause, outcome and scope.
+2. **Pillar 1:** Mechanism → Specific evidence → Explanatory significance.
+3. **Pillar 2:** Mechanism → Specific evidence → Explanatory significance.
+4. **Pillar 3:** Mechanism → Specific evidence → Explanatory significance.
+5. **Counterargument:** Present the strongest rival and identify evidence that discriminates between explanations.
+6. **Conclusion:** Establish scope conditions and implications.
+
+### Quick Practice Argument Maps
+
+| Question | Thesis in brief | Three evidence pillars |
+|---|---|---|
+| Why does competition produce war? | Systemic incentives are mediated by domestic and individual mechanisms | Security dilemma; doctrine; perception |
+| Why did the Cold War end peacefully? | Material pressure incentivized retrenchment; agency and identity shaped its form | Economic decline; Gorbachev; threat perceptions |
+| When does coercion succeed? | Credibility, preferences and acceptable alternatives matter | Credibility; stakes; reassurance |
+| Why do civil wars persist? | Commitment problems prevent mutually beneficial settlement | Disarmament; guarantees; enforcement |
+| Do norms matter? | Norms shape legitimate options subject to constraints | Nuclear taboo; humanitarian legitimacy; material constraints |
+| Does America need grand strategy? | Stable priorities aid coordination; rigid doctrines impede adaptation | Institutional benefits; material costs; domestic feasibility |
+
+## 6. Preparation Roadmap
+
+- [ ] WWI — systemic vs. domestic explanations
+- [ ] WWII — power, ideology, leadership and risk
+- [ ] Cold War — competition, restraint and transformation
+- [ ] Coercion — credibility, perception and bargaining
+- [ ] Civil conflict — commitment problems and intervention
+- [ ] Ethics — norms, legitimacy and material interests
+- [ ] Grand strategy — integration of competing paradigms
+
+For each topic, develop precise historical facts, assigned authors, competing interpretations, scope conditions and evidence that discriminates between theories.
+
+## 7. Evidence Card Template
+
+Duplicate the following template for each significant piece of evidence.
+
+### [Case / Finding]
+
+- **Outcome to explain:**
+- **Mechanism:**
+- **Specific historical evidence:**
+- **Assigned author / title / page:**
+- **Observable implication:**
+- **Rival explanation:**
+- **Limit / scope condition:**
+- **Relevant practice prompts:**
+- **Verification status:** Pending
+
+## 8. Source and Verification Notes
+
+- First-half foundation: `SEST_5000_Exam_Reference.pdf` (Lessons 1–6; 28 required readings).
+- Course scope: `SEST 5000-01 Fall 2026 Syllabus_Livieratos-1.docx`.
+- Second-half evidence and exact page references still require a reading-by-reading audit. Do not treat candidate historical applications as verified quotations or definitive causal findings.
+- The practice prompts and theses are analytical preparation, not official exam materials.
+
+**Goal:** Empirical precision in support of causal synthesis. Every important claim should have specific, attributable evidence behind it.
+
+
 # SEST 5001 Final Exam — Operation Iraqi Freedom
 
 ## Project purpose
